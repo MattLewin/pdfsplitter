@@ -50,6 +50,11 @@ what a link "points to".
   attach the `/GoToR` link annotations.
 - Requires Python 3.14+ (`requires-python` in `pyproject.toml`).
 
+## Versioning
+
+Installed via `uv tool install`. Any code change → bump `version` in
+`pyproject.toml` (currently `1.0.0`), so `uv tool upgrade` picks it up.
+
 ## Correctness anchor
 
 After any change to destination resolution or link rewriting, run
