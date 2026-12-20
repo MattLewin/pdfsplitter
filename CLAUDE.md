@@ -17,9 +17,9 @@ what a link "points to".
 
 ## Tooling
 
-- **mise** provisions Python and uv — `.mise.toml` pins Python 3.14 and
-  `uv = "latest"`; run `mise install` after cloning. `.mise.toml` is the sole
-  source of truth for the Python version — no `.python-version` file.
+- **uv** manages Python (no mise). `.python-version` = dev interpreter (3.15);
+  `requires-python >=3.14` = real floor (PEP 758 unparenthesized `except A, B:`
+  in `split_manual.py`) — don't raise without a reason; ruff/black target py314 to match.
 - Use **uv / uvx** for packaging, envs, and running everything. Never `pip`,
   `pipx`, or a hand-rolled venv.
 - Run ad hoc: `uv run --with pikepdf --with reportlab python split_manual.py outline manual.pdf`

@@ -111,8 +111,7 @@ pdfsplitter-verify manual.pdf out/
 ## Development
 
 ```sh
-mise install                 # Python 3.14 + uv, pinned in .mise.toml
-uv sync                      # create .venv with dev tools (black, ruff, mdformat, pre-commit)
+uv sync                      # .venv on .python-version's Python, with dev tools
 uvx pre-commit install       # enable the git hook
 uvx pre-commit run --all-files
 ```
