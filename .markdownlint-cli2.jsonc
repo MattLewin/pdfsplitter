@@ -1,0 +1,9 @@
+// Claude-facing files are never linted.
+{
+  "$schema": "https://raw.githubusercontent.com/DavidAnson/markdownlint-cli2/main/schema/markdownlint-cli2-config-schema.json",
+  "ignores": ["**/CLAUDE.md", "**/CLAUDE.local.md", "**/.claude/**"],
+  "config": {
+    // Line length: Prettier keeps prose line breaks as written.
+    "MD013": false,
+  },
+}
