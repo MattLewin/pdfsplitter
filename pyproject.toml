@@ -35,7 +35,7 @@ pdfsplitter-verify = "verify:main"
 
 [dependency-groups]
 dev = [
-    "black>=26",
+    "black>=26.10.1",
     "mdformat-gfm>=1.0",
     "pre-commit>=3.7",
     "ruff>=0.16",
